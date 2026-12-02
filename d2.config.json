@@ -8,7 +8,7 @@
   "direction": "auto",
   "pluginType": "DASHBOARD",
   "viteConfigExtensions": "vite-extensions.config.mts",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Individual data visualizer app and plugin",
   "entryPoints": {
     "app": "index.html",
