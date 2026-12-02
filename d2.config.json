@@ -1,0 +1,17 @@
+{
+  "type": "app",
+  "coreApp": true,
+  "name": "individual-data-visualizer",
+  "id": "b28f1f31-6f9d-487a-b314-0940110e224d",
+  "title": "Individual Data Visualizer",
+  "minDHIS2Version": "2.43",
+  "direction": "auto",
+  "pluginType": "DASHBOARD",
+  "viteConfigExtensions": "vite-extensions.config.mts",
+  "version": "0.1.7",
+  "description": "Individual data visualizer app and plugin",
+  "entryPoints": {
+    "app": "index.html",
+    "plugin": "plugin.html"
+  }
+}
