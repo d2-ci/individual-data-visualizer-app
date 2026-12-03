@@ -4,7 +4,7 @@
   "short_name": "individual-data-visualizer",
   "name": "Individual Data Visualizer",
   "description": "Individual data visualizer app and plugin",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "core_app": true,
   "launch_path": "index.html",
   "plugin_launch_path": "plugin.html",
@@ -18,7 +18,7 @@
   "icons": {
     "48": "dhis2-app-icon.png"
   },
-  "manifest_generated_at": "Thu Dec 03 2026 08:39:18 GMT+0000 (Coordinated Universal Time)",
+  "manifest_generated_at": "Thu Dec 03 2026 08:48:30 GMT+0000 (Coordinated Universal Time)",
   "display": "standalone",
   "theme_color": "#ffffff",
   "background_color": "#ffffff"
